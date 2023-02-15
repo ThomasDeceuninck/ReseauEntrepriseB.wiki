@@ -1,7 +1,7 @@
 # [1. Introduction](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki)
-* [[Présentation du Projet]]
-* [[Présentation du Groupe]]
-* [[Liens/Outils]]
+* [Présentation du Projet](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-projet)
+* [Présentation du Groupe](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-groupe)
+* [Liens/Outils](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki#liensoutils)
 
 # [2. Gestion de Projet](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki/Gestion-de-Projet)
  * [[Rôles]]
