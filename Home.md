@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://i.imgur.com/9fmWw65.jpg">
 </p>
@@ -60,23 +59,3 @@ La société en question se trouve sur 2 sites principaux, en France et au Canad
 [Clockify](https://app.clockify.me/shared/63e10d829a28bd6ecd19c89b)
 
 [Instagram](https://www.instagram.com/brainwash_corp/)
-
-Aucun fichier choisi
-Attach files by dragging & dropping, selecting or pasting them.
-Styling with Markdown is supported
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2023 GitHub, Inc.
-Footer navigation
-Terms
-Privacy
-[Security](https://github.com/TommyRiquet/ReseauEntrepriseB/security)
-Status
-Docs
-Contact GitHub
-Pricing
-API
-Training
-Blog
-[About](https://github.com/about)
