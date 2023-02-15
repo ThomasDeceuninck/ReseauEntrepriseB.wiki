@@ -1,32 +1,4 @@
-[Skip to content](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/_Sidebar/_edit#start-of-content)
-Search or jump to…
-[Pull requests](https://github.com/pulls)
-[Issues](https://github.com/issues)
-[Codespaces](https://github.com/codespaces)
-[Marketplace](https://github.com/marketplace)
-[Explore](https://github.com/explore)
- 
-@ThomasDeceuninck 
-[TommyRiquet](https://github.com/TommyRiquet)
-/
-[ReseauEntrepriseB](https://github.com/TommyRiquet/ReseauEntrepriseB)
-Public
-Fork your own copy of TommyRiquet/ReseauEntrepriseB
-Code
-Issues
-18
-Pull requests
-Actions
-Projects
-1
-Wiki
-Security
-Insights
-Editing _Sidebar
-_Sidebar
-    
-Edit mode: 
-Markdown
+
 # [1. Introduction](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki)
 * [Présentation du Projet](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-projet)
 * [Présentation du Groupe](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-groupe)
