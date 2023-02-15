@@ -4,9 +4,9 @@
 * [Liens/Outils](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki#liensoutils)
 
 # [2. Gestion de Projet](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki/Gestion-de-Projet)
- * [[Rôles]]
- * [[Règlement Interne]]
- * [[Etapes]]
+ * [Rôles](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki/Gestion-de-Projet#r%C3%B4les)
+ * [Règlement Interne](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki/Gestion-de-Projet#r%C3%A8glement-interne)
+ * [Etapes](https://github.com/ThomasDeceuninck/ReseauEntrepriseB/wiki/Gestion-de-Projet#etapes-%C3%A0-suivre)
 
 # [3. Résumés journaliers](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9sum%C3%A9s-Journaliers)
 
